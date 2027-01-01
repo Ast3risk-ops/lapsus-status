@@ -1,7 +1,7 @@
 url: https://login.microsoftonline.com/consumers/oauth2/v2.0/token
 status: up
 code: 200
-responseTime: 310
-lastUpdated: 2026-12-31T03:26:57.049Z
+responseTime: 85
+lastUpdated: 2027-01-01T03:32:50.381Z
 startTime: 2023-10-03T21:02:29.630Z
 generator: Upptime <https://github.com/upptime/upptime>
